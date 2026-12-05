@@ -46,9 +46,9 @@ Packwise still combines and sorts your bags. Gray items with a vendor price go t
 
 Bank bags and the keyring still open in the game's own windows.
 
-## Part of the WoW AddOns family
+## Part of the Forever Addons family
 
-Packwise works on its own and also comes in the [WoW AddOns](https://github.com/skyweezydeezy/WoW-AddOns) bundle with:
+Packwise works on its own and also comes in the [Forever Addons](https://github.com/skyweezydeezy/ForeverAddons) bundle with:
 
 - [Coinwise](https://github.com/skyweezydeezy/Coinwise): decides what to vendor, auction or keep, then sells it
 - [Wayflare](https://github.com/skyweezydeezy/Wayflare): search NPCs on the World Map

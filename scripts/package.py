@@ -2,7 +2,7 @@
 
 Every file in the addon folder goes into the ZIP under a single top-level
 folder named after the addon, which is what the family installer expects.
-The same script is used by every addon in the WoW AddOns family.
+The same script is used by every addon in the Forever Addons family.
 """
 from pathlib import Path
 import re
