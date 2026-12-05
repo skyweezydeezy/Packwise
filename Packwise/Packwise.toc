@@ -1,0 +1,16 @@
+## Interface: 16001
+## Title: |cffb98cffPackwise|r
+## Notes: All your bags in one window, sorted for you. With Coinwise it splits items into Auction, Vendor and Keep, most valuable first.
+## Author: SWD
+## Version: 0.1.0
+## IconTexture: Interface\Icons\INV_Misc_Bag_08
+## OptionalDeps: Coinwise
+## SavedVariables: PackwiseDB
+## X-Website: https://github.com/skyweezydeezy/Packwise
+## X-License: GPL-3.0
+
+Core.lua
+Sort.lua
+Restack.lua
+Hooks.lua
+Bag.lua
